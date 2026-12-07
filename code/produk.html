@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Produk </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-leaf">
+                    <img src="../Gambar/logo.png" alt="Logo Green Tani">
+                </div>
+                Green Tani
+            </a>
+            <button class="hamburger" aria-expanded="false" aria-controls="primary-navigation" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav>
+                <ul class="nav-menu" id="primary-navigation">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li class="nav-drop"><a href="produk.html" class="active" aria-haspopup="true">Produk</a>
+                        <ul class="nav-drop-menu">
+                            <li><a href="produk.html?tampil=jenis" data-tampil="jenis">Tunggal / Majemuk<small>Berdasarkan jenis pupuk</small></a></li>
+                            <li><a href="produk.html?tampil=bagian" data-tampil="bagian">Bagian Tumbuhan<small>Daun, akar, buah, bunga, umbi</small></a></li>
+                        </ul>
+                    </li>
+                    <li><a href="pesan.html">Pemesanan</a></li>
+                    <li><a href="riwayat.html">Riwayat</a></li>
+                    <li><a href="tentang.html">Tentang Kami</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="page-header">
+            <div class="container">
+                <h1>🌾Produk Pupuk</h1>
+                <p id="produkCount">Produk pupuk pilihan untuk kebutuhan lahan Anda. Klik produk untuk melihat info lengkapnya.</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <div class="produk-toolbar">
+                    <div>
+                        <span class="label">Tampilkan berdasarkan</span>
+                        <div class="seg" role="tablist" aria-label="Pengelompokan produk">
+                            <button type="button" data-tampil="jenis" role="tab">Tunggal / Majemuk</button>
+                            <button type="button" data-tampil="bagian" role="tab">Bagian Tumbuhan</button>
+                        </div>
+                    </div>
+                    <div class="chips" id="produkChips" aria-label="Filter"></div>
+                </div>
+                <div id="produkGroups"></div>
+                <p class="produk-cta">
+                    <a href="pesan.html" class="btn btn-green">Pesan Produk Anda →</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Pop-up info produk -->
+        <div class="pinfo-backdrop" id="pinfo" hidden>
+            <section class="pinfo" role="dialog" aria-modal="true" aria-labelledby="pinfoTitle">
+                <button type="button" class="pinfo-close" id="pinfoClose" aria-label="Tutup">×</button>
+                <div class="pinfo-side" id="pinfoSide"></div>
+                <div class="pinfo-body" id="pinfoBody"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><span>Green Tani</span></a>
+                <p>Platform digital untuk kebutuhan pupuk dan agrikultur Indonesia.</p>
+            </div>
+            <div class="footer-nav">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="produk.html">Produk</a></li>
+                    <li><a href="pesan.html">Pemesanan</a></li>
+                    <li><a href="riwayat.html">Riwayat</a></li>
+                    <li><a href="tentang.html">Tentang Kami</a></li>
+                </ul>
+            </div>
+            <div class="footer-nav">
+                <h4>Kontak</h4>
+                <p>📞 +62 812-3456-7890</p>
+                <p>✉️ info@mothernature.id</p>
+            </div>
+        </div>
+        <div class="footer-bottom"><div class="container"><p>&copy; 2026 Green Tani — Dibuat untuk Tugas Proyek Perancangan Web</p></div></div>
+    </footer>
+
+    <script src="../js/katalog.js"></script>
+    <script src="../js/kemasan.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
